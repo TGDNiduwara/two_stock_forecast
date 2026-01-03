@@ -1,0 +1,25 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+uv.lock
+
+# --- Data & Models (IMPORTANT) ---
+data/
+*.parquet
+*.csv
+*.pt
+*.pkl
+*.png
+*.html
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+
+# --- Mistake Cleanup ---
+# We accidentally created data folders inside src/ earlier. Ignore them.
+src/data/raw/
+src/data/processed/
+src/ingest/*.png
